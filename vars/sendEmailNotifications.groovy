@@ -1,4 +1,4 @@
-def call (string subject, string body, string recipient) {
+def call(String emailSubject, String emailBody, String recipients) {
     emailext (
         subject: subject,
         body: body,
